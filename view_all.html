@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+		integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+	<link rel="stylesheet" href="./style.css">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+	<title>View All</title>
+</head>
+<style>
+	body {
+		padding: 1px;
+	}
+
+	#come_back {
+		margin-top: 50px;
+	}
+
+	.restaurants {
+		height: auto;
+	}
+</style>
+
+<body>
+	<div class="container_1 text-center">
+		<div class="row">
+			<div class="col">
+				<div class="logo">
+					<img src="./image/Mask Group.svg" alt="" class="image_logo">
+					<div class="writing_logo">food <span>waGon</span></div>
+				</div>
+			</div>
+			<div class="col">
+				<div class="address">
+					Deliver to: <i class="bi bi-geo-alt-fill"></i> <span>Current Location</span>
+					Mohammadpur Bus Stand,Dhaka
+				</div>
+			</div>
+			<div class="col">
+				<div class="input_group">
+					<i class="bi bi-search"></i>
+					<input type="text" class="input_search" placeholder="Search Food">
+					<button type="button" class="btn btn-outline-warning" id="button_login">
+						<i class="bi bi-person-fill"></i>
+						Login
+					</button>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="container_5">
+		<div class="title_restaurant">
+			Featured Restaurants
+		</div>
+		<div class="restaurants" id="restaurants">
+			<div class="card_restaurant">
+				<div class="img_card_deal" style="background-image: url(./image/Image1.svg);">
+					<div class="card_deal">
+						<i class="bi bi-pin-angle-fill"></i>
+						20% off
+					</div>
+					<div class="card_fast">
+						<i class="bi bi-clock-fill"></i>
+						Fast
+					</div>
+				</div>
+				<div class="logo_name_res">
+					<img src="./image/Image-1.svg" alt="">
+					<div class="name_res">
+						<div>
+							Foodworld
+						</div>
+						<span style="font-weight: normal;">
+							<i class="bi bi-star-fill"></i>
+							46
+						</span>
+					</div>
+				</div>
+				<div class="badge_res">
+					Opens tomorrow
+				</div>
+			</div>
+			<div class="card_restaurant">
+				<div class="img_card_deal" style="background-image: url(./image/Image2.svg);">
+					<div class="card_deal">
+						<i class="bi bi-pin-angle-fill"></i>
+						15% off
+					</div>
+					<div class="card_fast">
+						<i class="bi bi-clock-fill"></i>
+						Fast
+					</div>
+				</div>
+				<div class="logo_name_res">
+					<img src="./image/Image-2.svg" alt="">
+					<div class="name_res">
+						<div>
+							Pizzahub
+						</div>
+						<span style="font-weight: normal;">
+							<i class="bi bi-star-fill"></i>
+							40
+						</span>
+					</div>
+				</div>
+				<div class="badge_res">
+					Opens tomorrow
+				</div>
+			</div>
+			<div class="card_restaurant">
+				<div class="img_card_deal" style="background-image: url(./image/Image3.svg);">
+					<div class="card_deal">
+						<i class="bi bi-pin-angle-fill"></i>
+						10% off
+					</div>
+					<div class="card_fast">
+						<i class="bi bi-clock-fill"></i>
+						Fast
+					</div>
+				</div>
+				<div class="logo_name_res">
+					<img src="./image/Image-3.svg" alt="">
+					<div class="name_res">
+						<div>
+							Donuts hut
+						</div>
+						<span style="font-weight: normal;">
+							<i class="bi bi-star-fill"></i>
+							20
+						</span>
+					</div>
+				</div>
+				<div class="badge_res_now">
+					Opens Now
+				</div>
+			</div>
+			<div class="card_restaurant">
+				<div class="img_card_deal" style="background-image: url(./image/Image4.svg);">
+					<div class="card_deal">
+						<i class="bi bi-pin-angle-fill"></i>
+						15% off
+					</div>
+					<div class="card_fast">
+						<i class="bi bi-clock-fill"></i>
+						Fast
+					</div>
+				</div>
+				<div class="logo_name_res">
+					<img src="./image/Image-4.svg" alt="">
+					<div class="name_res">
+						<div>
+							Donuts hut
+						</div>
+						<span style="font-weight: normal;">
+							<i class="bi bi-star-fill"></i>
+							50
+						</span>
+					</div>
+				</div>
+				<div class="badge_res_now">
+					Opens Now
+				</div>
+			</div>
+			<div class="card_restaurant">
+				<div class="img_card_deal" style="background-image: url(./image/Image5.svg);">
+					<div class="card_deal">
+						<i class="bi bi-pin-angle-fill"></i>
+						10% off
+					</div>
+					<div class="card_fast">
+						<i class="bi bi-clock-fill"></i>
+						Fast
+					</div>
+				</div>
+				<div class="logo_name_res">
+					<img src="./image/Image-5.svg" alt="">
+					<div class="name_res">
+						<div>
+							Ruby Tuesday
+						</div>
+						<span style="font-weight: normal;">
+							<i class="bi bi-star-fill"></i>
+							26
+						</span>
+					</div>
+				</div>
+				<div class="badge_res_now">
+					Opens Now
+				</div>
+			</div>
+			<div class="card_restaurant">
+				<div class="img_card_deal" style="background-image: url(./image/Image6.svg);">
+					<div class="card_deal">
+						<i class="bi bi-pin-angle-fill"></i>
+						25% off
+					</div>
+					<div class="card_fast">
+						<i class="bi bi-clock-fill"></i>
+						Fast
+					</div>
+				</div>
+				<div class="logo_name_res">
+					<img src="./image/Image-6.svg" alt="">
+					<div class="name_res">
+						<div>
+							Kuakata Fried Chicken
+						</div>
+						<span style="font-weight: normal;">
+							<i class="bi bi-star-fill"></i>
+							53
+						</span>
+					</div>
+				</div>
+				<div class="badge_res_now">
+					Opens Now
+				</div>
+			</div>
+			<div class="card_restaurant">
+				<div class="img_card_deal" style="background-image: url(./image/Image7.svg);">
+					<div class="card_deal">
+						<i class="bi bi-pin-angle-fill"></i>
+						10% off
+					</div>
+					<div class="card_fast">
+						<i class="bi bi-clock-fill"></i>
+						Fast
+					</div>
+				</div>
+				<div class="logo_name_res">
+					<img src="./image/Image-7.svg" alt="">
+					<div class="name_res">
+						<div>
+							Red Square
+						</div>
+						<span style="font-weight: normal;">
+							<i class="bi bi-star-fill"></i>
+							45
+						</span>
+					</div>
+				</div>
+				<div class="badge_res_now">
+					Opens Now
+				</div>
+			</div>
+			<div class="card_restaurant">
+				<div class="img_card_deal" style="background-image: url(./image/Image8.svg);">
+					<div class="card_deal">
+						<i class="bi bi-pin-angle-fill"></i>
+						10% off
+					</div>
+					<div class="card_fast">
+						<i class="bi bi-clock-fill"></i>
+						Fast
+					</div>
+				</div>
+				<div class="logo_name_res">
+					<img src="./image/Image-8.svg" alt="">
+					<div class="name_res">
+						<div>
+							Taco Bell
+						</div>
+						<span style="font-weight: normal;">
+							<i class="bi bi-star-fill"></i>
+							35
+						</span>
+					</div>
+				</div>
+				<div class="badge_res_now">
+					Opens Now
+				</div>
+			</div>
+		</div>
+		<button type="button" class="btn btn-warning" id="come_back"><i class="bi bi-caret-left-fill"></i></button>
+	</div>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+		integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+		crossorigin="anonymous"></script>
+	<script src="./index.js"></script>
+	<script src="./view_all.js"></script>
+</body>
+
+</html>
